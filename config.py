@@ -58,8 +58,8 @@ def get_local_network():
 # Определяем локальную сеть для клиента
 CLIENT_CONFIG['local_network'] = get_local_network()
 
-# Глобальные настройки
-try:
-    SERVER_URL = f"http://localhost:{SERVER_CONFIG['port']}"
-except:
-    SERVER_URL = "http://localhost:7031"
+# # Глобальные настройки
+# try:
+#     SERVER_URL = f"http://localhost:{SERVER_CONFIG['port']}"
+# except:
+SERVER_URL = "http://nmapscan.oxnack.com:80"
